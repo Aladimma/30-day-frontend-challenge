@@ -1,8 +1,5 @@
 
-/* GOOGLE FONT */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
-
-/* GENERAL STYLING */
+/* RESET */
 * {
     margin: 0;
     padding: 0;
@@ -14,115 +11,170 @@ html {
 }
 
 body {
-    font-family: 'Inter', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue",
+                 Arial, sans-serif;
     background: #f5f5f7;
     color: #1d1d1f;
-    line-height: 1.7;
+    line-height: 1.6;
 }
 
-/* HEADER */
+/* HEADER / HERO */
 header {
+    background: #000000;
+    color: white;
     text-align: center;
-    padding: 80px 20px 50px;
-    background: #ffffff;
+    padding: 100px 20px 65px;
 }
 
 header h1 {
-    font-size: clamp(42px, 7vw, 76px);
-    font-weight: 800;
-    letter-spacing: -4px;
-    line-height: 1.1;
-    margin-bottom: 30px;
+    font-size: clamp(45px, 8vw, 85px);
+    font-weight: 700;
+    letter-spacing: -5px;
+    line-height: 1.05;
+    margin-bottom: 45px;
 }
 
 /* NAVIGATION */
 nav ul {
     display: flex;
     justify-content: center;
+    gap: 35px;
     flex-wrap: wrap;
-    gap: 12px;
     list-style: none;
 }
 
 nav a {
+    color: #d2d2d7;
     text-decoration: none;
-    color: #424245;
-    font-size: 14px;
-    font-weight: 500;
-    padding: 10px 18px;
-    border-radius: 30px;
-    background: #f5f5f7;
-    transition: 0.3s ease;
+    font-size: 13px;
+    transition: color 0.3s ease;
 }
 
 nav a:hover {
-    background: #1d1d1f;
     color: #ffffff;
 }
 
-/* MAIN CONTENT */
+/* MAIN */
 main {
-    max-width: 950px;
-    margin: 50px auto;
-    padding: 0 25px;
+    width: 100%;
 }
 
-/* CONTENT SECTIONS */
+/* SECTIONS */
 section {
-    background: #ffffff;
-    padding: 55px;
-    margin-bottom: 25px;
-    border-radius: 22px;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
-}
-
-section h2 {
-    font-size: 36px;
-    font-weight: 700;
-    letter-spacing: -1.5px;
-    margin-bottom: 18px;
-}
-
-section h3 {
-    font-size: 20px;
+    text-align: center;
+    padding: 100px 25px;
     margin-bottom: 12px;
+    background: #ffffff;
 }
 
+/* SECTION HEADINGS */
+section h2 {
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 700;
+    letter-spacing: -3px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+/* PARAGRAPHS */
 section p {
+    max-width: 650px;
+    margin: 0 auto 25px;
     color: #6e6e73;
-    font-size: 16px;
-    margin-bottom: 20px;
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+/* SUBHEADINGS */
+section h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
 }
 
 /* LISTS */
-ul, ol {
-    padding-left: 22px;
-}
-
-li {
-    padding: 5px 0;
-    color: #424245;
-}
-
-li ul {
-    margin-top: 8px;
+section ul,
+section ol {
+    display: inline-block;
+    text-align: left;
+    margin: 15px auto;
     padding-left: 25px;
 }
 
-/* TEXT FORMATTING */
+section li {
+    color: #424245;
+    font-size: 17px;
+    padding: 6px 0;
+}
+
+section li ul {
+    margin: 5px 0;
+}
+
+/* SECOND SECTION */
+#favorite-foods {
+    background: #f5f5f7;
+}
+
+/* GOALS SECTION */
+#goals {
+    background: #000000;
+    color: #ffffff;
+}
+
+#goals p,
+#goals li {
+    color: #a1a1a6;
+}
+
+#goals h3 {
+    color: #ffffff;
+}
+
+#goals strong {
+    color: #ffffff;
+}
+
+#goals mark {
+    background: #0071e3;
+    color: #ffffff;
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+
+/* FUN FACTS */
+aside {
+    background: #0071e3;
+    color: white;
+    text-align: center;
+    padding: 85px 25px;
+    margin-bottom: 12px;
+}
+
+aside h3 {
+    font-size: 45px;
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+}
+
+aside p,
+aside li {
+    color: #e5f1ff;
+    font-size: 17px;
+}
+
+aside ul {
+    display: inline-block;
+    text-align: left;
+    padding-left: 25px;
+}
+
+/* STRONG AND EMPHASIS */
 strong {
-    color: #1d1d1f;
+    font-weight: 700;
 }
 
 em {
     color: #0071e3;
-}
-
-mark {
-    background: #e8f2ff;
-    color: #0071e3;
-    padding: 3px 7px;
-    border-radius: 5px;
 }
 
 /* HORIZONTAL LINE */
@@ -130,70 +182,55 @@ hr {
     display: none;
 }
 
-/* FUN FACTS */
-aside {
-    background: #e8f2ff;
-    padding: 45px 55px;
-    border-radius: 22px;
-    margin-bottom: 25px;
-}
-
-aside h3 {
-    font-size: 28px;
-    letter-spacing: -1px;
-    margin-bottom: 12px;
-}
-
-aside p {
-    color: #555;
-    margin-bottom: 15px;
-}
-
 /* FOOTER */
 footer {
+    background: #f5f5f7;
     text-align: center;
-    padding: 35px 20px;
-    background: #ffffff;
-    color: #86868b;
-    font-size: 13px;
+    padding: 30px 15px;
 }
 
-/* MOBILE RESPONSIVENESS */
+footer p {
+    color: #86868b;
+    font-size: 12px;
+}
+
+/* MOBILE DESIGN */
 @media (max-width: 600px) {
 
     header {
-        padding: 55px 15px 35px;
+        padding: 75px 15px 45px;
     }
 
     header h1 {
-        font-size: 43px;
-        letter-spacing: -2px;
+        letter-spacing: -3px;
+        margin-bottom: 35px;
     }
 
     nav ul {
-        gap: 8px;
-    }
-
-    nav a {
-        font-size: 12px;
-        padding: 9px 13px;
-    }
-
-    main {
-        margin: 25px auto;
-        padding: 0 15px;
+        gap: 18px;
     }
 
     section {
-        padding: 30px 25px;
-        border-radius: 16px;
+        padding: 75px 20px;
     }
 
     section h2 {
-        font-size: 28px;
+        letter-spacing: -2px;
+    }
+
+    section p {
+        font-size: 16px;
+    }
+
+    section li {
+        font-size: 15px;
     }
 
     aside {
-        padding: 30px 25px;
+        padding: 65px 20px;
+    }
+
+    aside h3 {
+        font-size: 36px;
     }
 }
