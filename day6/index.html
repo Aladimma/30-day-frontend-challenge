@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+</head>
+<body>
+
+  <h1>Student Registration Form</h1>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Student Details</legend>
+
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <br><br>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <br><br>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required>
+
+      <br><br>
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob">
+
+      <br><br>
+
+      Gender: <br>
+      <input type="radio" id="male" name="gender" value="Male">
+      <label for="male">Male</label>
+
+      <input type="radio" id="female" name="gender" value="Female">
+      <label for="female">Female</label>
+
+       <input type="radio" id="others" name="gender" value="others">
+      <label for="others">Others</label>
+
+      <br><br>
+
+      <label for="course">Course:</label>
+      <select id="course" name="course">
+        <option value="HTML">HTML</option>
+        <option value="CSS">CSS</option>
+        <option value="JavaScript">JavaScript</option>
+      </select>
+
+      <br><br>
+
+      Interests:<br>
+      <input type="checkbox" id="design" name="interests" value="Design">
+      <label for="design">Design</label>
+
+      <input type="checkbox" id="coding" name="interests" value="Coding">
+      <label for="coding">Coding</label>
+
+      <br><br>
+
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="4"></textarea>
+
+      <br><br>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+
+    </fieldset>
+  </form>
+
+</body>
+</html>
+
+<style>
+    fieldset {
+      text-align: left;
+      font-size: 10px;
+      background-color: #cf3333;
+      font-family: Verdana, sans-serif;
+    }
+    legend {
+      font-size: 10px;
+      font-weight: bold;
+      background-color: #cf3333;
+    }
+    h1 {
+      text-align: center;
+      color: #cf3333;
+      font-family: Verdana, sans-serif;
+    }
+    </style>

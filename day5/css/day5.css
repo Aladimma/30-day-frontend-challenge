@@ -1,0 +1,35 @@
+table {
+  border-collapse: collapse;
+  width: 80%;
+  margin: 20px auto;
+  border: 1px solid #e64949;
+  background-color: #ffffff;
+}
+
+th {
+  text-align: center;
+  color: #611f1f;
+  background-color: #a06969;
+}
+
+td {
+  border: 1px solid #9c0c0c;
+  padding: 5px;
+  text-align: center;
+}
+
+caption {
+  font-size: 1em;
+  margin-bottom: 5px;
+  color: #093103;
+}
+
+h1 {
+  color: #080da3;
+  text-align: center;
+}
+
+body {
+  background-color: aqua;
+  font-family: Arial, sans-serif;
+}
